@@ -1,6 +1,7 @@
 // The 2024 TODO Alibi (make.fun entry)
 // Gate 1-200 characters, one line. Deadpan ownership: the TODO is
 // load-bearing now, with a countable inventory and a short kicker.
+// Verified 2026-12-16: entry is 114 chars, gate check static + run PASS.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
